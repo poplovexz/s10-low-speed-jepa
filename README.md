@@ -4,7 +4,7 @@
 
 **当前结论**　三项单轴目标在 MuJoCo 中均产生同向运动。官方 C++ 策略控制器已在 x86_64 离线复验。尚未在 RK3588 上编译、运行完整 ROS 2 链路或进行实机验收。拖轮、实际温升和步态观感仍需同机对照。
 
-[24 秒并排仿真视频](v5/results/comparison.mp4) · [完整 SDK 工程生成、RK3588 编译及回退](SDK.md) · [训练和优化细节](METHOD.md) · [全部 V5 数据](v5/results/) · [检查记录](v5/results/report.txt)
+[24 秒中文对比视频](v5/matched/comparison-zh.mp4) · [60 组配对测试与图表](v5/matched/) · [完整 SDK 工程生成、RK3588 编译及回退](SDK.md) · [训练和优化细节](METHOD.md) · [V5 基础数据](v5/results/) · [检查记录](v5/results/report.txt)
 
 ## 复核对象
 

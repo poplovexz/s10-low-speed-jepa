@@ -1,0 +1,37 @@
+[display]
+policies = ["factory", "candidate"]
+names = ["原厂", "V5"]
+palette = ["#cc6726", "#006d73"]
+ink = "#152f44"
+muted = "#496375"
+grid = "#dce6eb"
+font = "Noto Sans CJK SC"
+dpi = 165
+units = ["cm", "cm", "°"]
+scale = ["centimeter", "centimeter", "degree"]
+labels = ["前进", "横移", "转向"]
+displacements = ["dx", "dy", "yaw"]
+speed_units = ["m/s", "m/s", "rad/s"]
+
+[review]
+wheels = ["左前轮", "右前轮", "左后轮", "右后轮"]
+index = 1
+axis = "Y"
+comparison = "return.csv"
+contact = "contact.csv"
+
+[video]
+source = "comparison.mp4"
+metrics = ["factory", "nominal"]
+movie = "comparison-zh.mp4"
+teaser = "lateral.gif"
+header_px = 44
+footer_px = 43
+background = "0x101e31"
+colors = ["0xffca8a", "0x79f1d4"]
+heading_px = 23
+body_px = 20
+inset_px = 20
+crf = 16
+gif_width = 880
+gif_fps = 10
