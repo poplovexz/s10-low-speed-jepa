@@ -1,0 +1,30 @@
+sweep candidate total 186 flags 0
+signed target 36 of 36
+X min, mean, max 0.049848 0.049952 0.050043
+Y min, mean, max 0.048712 0.049209 0.04961
+Yaw min, mean, max 0.049939 0.050428 0.051152
+sweep factory total 186 flags 0
+signed target 23 of 36
+X min, mean, max 0.010927 0.011469 0.011658
+Y min, mean, max -3e-05 4e-06 2.2e-05
+Yaw min, mean, max -0.005699 -0.005183 -0.004103
+stress candidate total 180 flags 0
+signed target 180 of 180
+X min, mean, max 0.049874 0.04995 0.050031
+Y min, mean, max 0.048285 0.049555 0.050782
+Yaw min, mean, max 0.048481 0.049845 0.051221
+stress factory total 180 flags 0
+signed target 116 of 180
+X min, mean, max 0.011082 0.0116 0.011826
+Y min, mean, max -1e-05 9e-06 2.1e-05
+Yaw min, mean, max -0.006041 -0.005342 -0.004324
+steps candidate total 20 flags 0
+cleared 6
+steps factory total 20 flags 0
+cleared 6
+sequence candidate total 96 flags 0
+sequence factory total 96 flags 0
+return candidate total 180 flags 0
+return factory total 180 flags 0
+endurance candidate total 12 flags 0
+endurance factory total 12 flags 0

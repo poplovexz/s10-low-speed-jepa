@@ -1,0 +1,10 @@
+[stress]
+seed = 7311649
+trials = 24
+mu = [0.35,1.45]
+mass_ratio = [0.94,1.08]
+com_shift_y = [-0.020,0.020]
+kd_ratio = [0.9,1.1]
+gyro_noise = 0.016
+delay_frames = [2]
+signs = [1,-1]

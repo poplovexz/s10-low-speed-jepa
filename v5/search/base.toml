@@ -1,0 +1,57 @@
+[design]
+lean_bound = 0.004
+heading_range = 0.091
+heading_bound = 0.09
+trim_limit = 0.048
+entry_knee = 0.51
+entry_qdot = 0.45
+entry_roll = 0.021
+tilt_guard_deg = [4.0, 7.0]
+lateral_limit = 0.154
+switch_gaits = true
+feedback_limit = 0.95
+correction_limit = 0.8
+front = [1.0, 1.0, -1.0, -1.0]
+side = [1.0, -1.0, 1.0, -1.0]
+radius = 0.081
+half_length = 0.2277
+wheel_y = 0.125
+blend_begin = 0.2
+blend_end = 0.26
+step_scale = 0.01
+eps = 1e-05
+settle_gain = 0.2
+phase_min = 0.02
+phase_max = 2.0
+
+[gait]
+lateral_trim = -0.16
+rate = 3.125
+knee = 0.42541605408980304
+lift = 0.1031330197322526
+arc = 0.0009664949472985758
+lean = 0.20044571496572278
+shift = 0.012
+stride = 0.23
+turn_stride = 0.244
+phase = 1.6428860275703658
+start = 2.1611435278492395
+wheel_gain = 1.0
+wheel_turn = 1.0
+gyro = 0.55
+roll_balance = 0.0
+pitch_balance = 0.0
+yaw_balance = -0.04
+support = 0.030927833834597265
+balance = 0.006431372280502637
+slew = 0.09248437850872249
+release = 0.17
+memory = 0.060591979399358176
+heading_gain = 2.1585103708338753
+turn_gain = 4.0
+heading_bias = 0.02
+retention = 0.998
+right_stride = 0.204
+
+rest_narrow = 0.039980939370201016
+wheel_trim = 0.001026602537957463

@@ -1,0 +1,5 @@
+[fit]
+instant=0.003
+ridge=0.00000001
+channels=[[0,6],[9,21],[25,41]]
+folds=5

@@ -101,6 +101,9 @@ class FlatSim:
             total += force[0] * abs(lateral)
         return total / normal if normal else 0.
 
+    def integrate(self):
+        mj.mj_step(self.model, self.d)
+
     def advance(self, cmd, collect):
         d, m, r = self.d, self.model, self.r
         # Refresh kinematics at the start of the control period.
@@ -128,7 +131,7 @@ class FlatSim:
         torque_sq = np.zeros(m.nu)
         for _ in range(self.decimation):
             d.ctrl[:] = kp * (goal - d.qpos[self.q]) + kd * (vgoal - d.qvel[self.v])
-            mj.mj_step(m, d)
+            self.integrate()
             if collect:
                 torque_sq += np.square(d.actuator_force)
         self.tick += 1

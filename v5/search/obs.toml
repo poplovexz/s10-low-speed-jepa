@@ -1,0 +1,18 @@
+[stress]
+seed = 423569
+trials = 210
+mu = [0.5,1.25]
+mass_ratio = [0.94,1.08]
+com_shift_y = [-0.017,0.017]
+kd_ratio = [0.9,1.1]
+gyro_noise = 0.011
+delay_frames = [0,1,2]
+signs = [1,-1]
+
+[observer]
+axis = 'Y'
+features = ["stride","right_stride"]
+measure = "Y"
+seed = 65023
+offset = [-0.095,0.095]
+timing = {warmup_s=3.8,command_s=4.2,exclude_s=1.0,stop_s=0.2}

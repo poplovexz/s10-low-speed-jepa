@@ -18,9 +18,9 @@
 
 ```bash
 python3.12 prepare_sdk.py --config experiment.toml --spec sdk.toml \
-  --policy policy.onnx --reference results/parity.json --out ws
+  --policy policy.onnx --reference v5/results/parity.json --out ws
 sha256sum ws/src/S10_sdk_deploy/policy/policy.onnx
-tar -czf s10-sdk-v2.tar.gz -C ws LICENSE src
+tar -czf s10-sdk-v5.tar.gz -C ws LICENSE src
 ```
 
 若已有包含该提交的官方 Git 仓库，可加 `--checkout /path/to/sdk_deploy`。仅做原厂对照时，省略候选模型和参考记录。以下第二条命令预期只报告一个文件差异。
@@ -33,7 +33,7 @@ diff -qr baseline/src ws/src
 | 模型 | SHA-256 |
 |---|---|
 | 原厂 | `92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d` |
-| V2 | `96486523e282e956d5cfcf04dbc6bb3aad8915abbaa6fa11568b5c34f43d23bb` |
+| V5 | `799c88a8f0f9883bb41207244067f03a12fbb5e78ef95b94e4bd02b2f62cd358` |
 
 ## 2　无需 ROS 的官方 C++ 闭环复核
 
@@ -42,12 +42,12 @@ diff -qr baseline/src ws/src
 ```bash
 bash build_runner.sh ws/src/S10_sdk_deploy x86 sdk_runner
 python sdk_test.py --config experiment.toml --spec sdk.toml --runner ./sdk_runner \
-  --sdk ws/src/S10_sdk_deploy --reference results/nominal --out sdk-run-v2.csv
+  --sdk ws/src/S10_sdk_deploy --reference v5/results/nominal --out sdk-run-v5.csv
 python sdk_test.py --config experiment.toml --spec sdk.toml --runner ./sdk_runner \
   --sdk baseline/src/S10_sdk_deploy --reference results/factory --out sdk-run-factory.csv
 ```
 
-每场独立启动官方控制器，用完整 XML 和控制器实际输出的 kp、位置目标、kd、速度目标与前馈做 1 kHz 积分。每 20 ms 发送一次关节位置、速度、机身旋转矩阵、角速度和指令。观测构造、动作排序、启动缓升和上一帧动作由官方实现负责。Python 中的参考会话只做签名检查，实际控制由 C++ 推理。核对结果见 [V2](results/sdk-nominal.csv) 与[原厂](results/sdk-factory.csv)。
+每场独立启动官方控制器，用完整 XML 和控制器实际输出的 kp、位置目标、kd、速度目标与前馈做 1 kHz 积分。每 20 ms 发送一次关节位置、速度、机身旋转矩阵、角速度和指令。观测构造、动作排序、启动缓升和上一帧动作由官方实现负责。Python 中的参考会话只做签名检查，实际控制由 C++ 推理。核对结果见 [V5](v5/results/sdk-nominal.csv) 与[原厂](results/sdk-factory.csv)。
 
 `sdk.toml` 的 0.001 容差只用于识别两种模拟实现之间的异常差异。位置、角度、速度均保留原始数据供进一步检查。此路径不模拟 ROS 调度、键盘、DDS 或真实感知误差。
 
@@ -79,12 +79,12 @@ ros2 pkg executables s10_sdk_deploy
 
 ### RK3588 目标板
 
-将 `s10-sdk-v2.tar.gz` 置于目标板的空工作目录，原地解压编译。按固定版本官方 ARM 示例使用 Foxy。若评审镜像预装其他 ROS 2 发行版，应按镜像实际路径加载对应环境，使用新的工作区。不要混用不同发行版的 build 或 install 目录。
+将 `s10-sdk-v5.tar.gz` 置于目标板的空工作目录，原地解压编译。按固定版本官方 ARM 示例使用 Foxy。若评审镜像预装其他 ROS 2 发行版，应按镜像实际路径加载对应环境，使用新的工作区。不要混用不同发行版的 build 或 install 目录。
 
 ```bash
-mkdir s10-v2
-tar -xzf s10-sdk-v2.tar.gz -C s10-v2
-cd s10-v2
+mkdir s10-v5
+tar -xzf s10-sdk-v5.tar.gz -C s10-v5
+cd s10-v5
 source /opt/ros/foxy/setup.bash
 command -v colcon aarch64-linux-gnu-gcc aarch64-linux-gnu-g++
 sha256sum src/S10_sdk_deploy/policy/policy.onnx

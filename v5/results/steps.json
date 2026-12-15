@@ -1,0 +1,14 @@
+{
+  "policies": {
+    "factory": "92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d",
+    "candidate": "799c88a8f0f9883bb41207244067f03a12fbb5e78ef95b94e4bd02b2f62cd358"
+  },
+  "mujoco": "4.1.0",
+  "ort": "1.32.0",
+  "numpy": "1.26.4",
+  "kind": "steps",
+  "script": "a4f9f898ebbdd6fae1e1f71d293a78b53a5230b9a10e33d4c1d6585e9047858e",
+  "config": "3d4ca4367362899ef8975f616f7c1285272549c211b84a02b0eb6bd40bbfd4bf",
+  "study": "38f38931b132046803d43d4935c867184314b2780494070e434f3df55bcd5d21",
+  "xml": "af7fadc8c8af97a015ec7b3c44ff762a5bad9279f3cddd89b06a39d84eb5ec5d"
+}

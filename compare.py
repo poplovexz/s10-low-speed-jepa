@@ -22,6 +22,7 @@ def main():
     cli=argparse.ArgumentParser(description=__doc__)
     for k in ("old","new","study","out"):
         cli.add_argument("--"+k,type=Path,required=True)
+    cli.add_argument("--versions",nargs=2,default=("V1","V2"))
     a=cli.parse_args()
     stress=read(a.study)["stress"]
     expected=stress["trials"]*len(stress["signs"])
@@ -30,7 +31,7 @@ def main():
         raise ValueError("Trials are not matched")
     summary=[]
     for sign in stress["signs"]:
-        for name,rows in [("V1",before),("V2",after)]:
+        for name,rows in zip(a.versions,(before,after)):
             group=[rows[k] for k in before if np.sign(float(rows[k]["command"]))==sign]
             if len(group)!=stress["trials"]:
                 raise ValueError("Invalid sign counts")

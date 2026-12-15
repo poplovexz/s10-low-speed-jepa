@@ -63,7 +63,7 @@ python finish.py --config experiment.toml --gait calibrate.toml --ranking calibr
 
 V2 使用机体角速度与重力投影估算航向变化。在有横移且无转向指令时，按 20 ms 更新带泄漏积分的航向误差，保留系数 0.998，限幅 ±0.09 rad。修正转速为误差乘以 −1.25，限幅 ±0.048 rad/s。前一帧腿部目标中的左右差分承载该状态。它无法长期提供绝对航向。
 
-前后腿的另一组对称偏置记录滤波后的重力投影偏差。正向横移按该估计调整步幅，负向步幅独立校准。所有反馈均来自原有输入，参数见 policy.toml，公式见 gait.py。16 组初筛使用三档摩擦、双向横移、每段 12 秒。随后用 calibration.toml 的 60 组扰动检验侧倾与速度的关系，比较不同补偿幅度。最终保留 first.toml，另用 unseen.toml 的独立随机种子比较 V1 和 V2。
+前后腿的另一组对称偏置记录滤波后的重力投影偏差。正向横移按该估计调整步幅，负向步幅独立校准。所有反馈均来自原有输入，参数见 v2.toml，公式见 gait.py。16 组初筛使用三档摩擦、双向横移、每段 12 秒。随后用 calibration.toml 的 60 组扰动检验侧倾与速度的关系，比较不同补偿幅度。最终保留 first.toml，另用 unseen.toml 的独立随机种子比较 V1 和 V2。
 
 ```bash
 python explore.py --config experiment.toml --root assets --gait control.toml --count 16 --workers 8 --out runs/control.csv
@@ -71,10 +71,10 @@ for name in heading first stronger; do
   python gait.py --config experiment.toml --root assets --gait "results/calibration/$name.toml" --out "runs/$name.onnx"
   python diagnose.py --config experiment.toml --root assets --study calibration.toml --policy "runs/$name.onnx" --workers 8 --out "runs/$name.csv"
 done
-cmp runs/first.onnx policy.onnx
+cmp runs/first.onnx v2.onnx
 ```
 
-以上三组数据依次对应 results/calibration 下的 lean.csv、corrected.csv、stronger.csv。留出试验和完整对照由 replay.sh 复现。不同平台的接触求解可能累积数值误差，应同时检查方向、轨迹及失败标志。
+以上三组数据依次对应 results/calibration 下的 lean.csv、corrected.csv、stronger.csv。留出试验和完整对照由 replay_v2.sh 复现。不同平台的接触求解可能累积数值误差，应同时检查方向、轨迹及失败标志。
 
 ## 5　图表和视频
 
@@ -82,7 +82,7 @@ cmp runs/first.onnx policy.onnx
 
 ```bash
 python chart.py --base results/factory --data results/nominal --font "Noto Sans CJK SC" --dpi 150 --out plot.png
-MUJOCO_GL=egl LP_NUM_THREADS=3 python render.py --config experiment.toml --view render.toml --sdk baseline/src/S10_sdk_deploy --policy policy.onnx --results results --out video_run --workers 6
+MUJOCO_GL=egl LP_NUM_THREADS=3 python render.py --config experiment.toml --view render.toml --sdk baseline/src/S10_sdk_deploy --policy v2.onnx --results results --out video_run --workers 6
 ```
 
 ## 文件边界
