@@ -1,0 +1,6 @@
+[gate]
+full_until=0.095
+off_at=0.155
+cross_width=0.065
+on_at=0.010
+full_from=0.020

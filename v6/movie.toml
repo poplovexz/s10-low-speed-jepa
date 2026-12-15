@@ -1,0 +1,13 @@
+[scene]
+axis="Y"
+original="policy.onnx"
+original_data="v5/results"
+candidate="v6/policy.onnx"
+candidate_data="v6/results"
+versions=["V5","V6"]
+colors=["0xFFCD85","0x72F7DC"]
+background="0x101C2E"
+size=20
+title_h=44
+replay_s=2.0
+slowdown=4

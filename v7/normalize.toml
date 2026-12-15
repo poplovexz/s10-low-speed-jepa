@@ -1,0 +1,3 @@
+[normalize]
+tolerance=0.000001
+valid_norm=[0.65,1.35]

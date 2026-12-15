@@ -1,0 +1,152 @@
+{
+  "config": {
+    "source": {
+      "package": "src/S10_sdk_deploy",
+      "sdk_version": "aebe93a7db39ecfec01af40ba269b8456b733d94",
+      "training_version": "704ebfaa9312873f726906ec8b1cd960879a5a6d",
+      "model": "S10_description/s10_mjcf/mjcf/S10.xml",
+      "policy": "policy/policy.onnx",
+      "sha256": "92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d"
+    },
+    "runner": {
+      "input": "obs",
+      "output": "actions",
+      "base": "base_link",
+      "floor": "floor",
+      "legs": [
+        "fl",
+        "fr",
+        "hl",
+        "hr"
+      ],
+      "limb": [
+        "hipx",
+        "hipy",
+        "knee"
+      ],
+      "wheel": "wheel",
+      "nominal": [
+        [
+          0.05,
+          -0.35,
+          0.65,
+          0.0
+        ],
+        [
+          -0.05,
+          -0.35,
+          0.65,
+          0.0
+        ],
+        [
+          0.05,
+          0.35,
+          -0.65,
+          0.0
+        ],
+        [
+          -0.05,
+          0.35,
+          -0.65,
+          0.0
+        ]
+      ],
+      "kp": [
+        80.0,
+        80.0,
+        80.0,
+        0.0
+      ],
+      "kd": [
+        2.0,
+        2.0,
+        2.0,
+        0.8
+      ],
+      "action_scale": [
+        0.125,
+        0.25,
+        0.25,
+        5.0
+      ],
+      "omega_scale": 0.25,
+      "speed_scale": 0.05,
+      "ramp_steps": 150,
+      "start_kp_scale": 0.2,
+      "ramp_kd_scale": 1.5,
+      "policy_dt": 0.02,
+      "sim_dt": 0.001
+    },
+    "protocol": {
+      "warmup_s": 5.0,
+      "command_s": 6.0,
+      "exclude_s": 1.0,
+      "stop_s": 2.0,
+      "min_height_m": 0.22,
+      "max_tilt_deg": 45,
+      "axes": [
+        "X",
+        "Y",
+        "Yaw"
+      ],
+      "target": 0.05,
+      "sweep": [
+        -0.35,
+        -0.18,
+        -0.1,
+        -0.05,
+        -0.03,
+        0.03,
+        0.05,
+        0.1,
+        0.18,
+        0.35
+      ],
+      "nominal_mu": 1.0,
+      "train_mu": [
+        0.55,
+        0.85,
+        1.0,
+        1.2
+      ],
+      "test_mu": [
+        0.4,
+        1.35
+      ],
+      "threads": 1
+    },
+    "study": {
+      "horizon_steps": 10,
+      "batch": 512,
+      "updates": 800,
+      "seeds": [
+        17,
+        37,
+        71
+      ],
+      "lr": 0.001,
+      "hidden": 128,
+      "latent": 32,
+      "ema": 0.99,
+      "aux_weight": 0.25,
+      "floor_std": 1e-05,
+      "labels": [
+        "vx",
+        "vy",
+        "wz",
+        "slip"
+      ],
+      "direction": 0.1,
+      "magnitude": 0.1,
+      "cka": 0.1
+    }
+  },
+  "policy_sha256": "71278b016067397a6356192024d100bd7694fc3f048956d0d0fc9b79b85eb5b1",
+  "xml_sha256": "af7fadc8c8af97a015ec7b3c44ff762a5bad9279f3cddd89b06a39d84eb5ec5d",
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "mujoco": "4.1.0",
+  "ort": "1.32.0",
+  "small": true,
+  "script_sha256": "c74f23e6bb915798f5f440e4d3e99e8ec9d92f4f02a22887563ed01747ba4311"
+}

@@ -1,0 +1,18 @@
+[style]
+font="Noto Sans CJK JP"
+ink="#102939"
+sub="#476274"
+grid="#DAE6EC"
+bg="#F2F6F8"
+colors=["#007C70","#B35A25","#42669B"]
+dpi=140
+[plots]
+models=["V7","375-V2","348-v179"]
+labels=["V7","375 号","348 号"]
+fields=["mae","sd","slide_mm","peak_deg","force_n","finished"]
+units=["mm/s","mm/s","mm","°","N","项"]
+names=["横移均速误差","横移速度波动","承载侧滑","偏航峰值","接地力峰值","地形完成数"]
+scale=[1000,1000,1,1,1,1]
+precision=[2,2,1,2,1,0]
+sections=["flat","transition","payload","near","mixed","holdout","brake_holdout"]
+section_labels=["平地","指令切换","偏载与延迟","邻近速度","混合指令","随机扰动","急减速"]

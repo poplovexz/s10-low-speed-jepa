@@ -1,0 +1,12 @@
+[external]
+revision="6a5199107794fceb76c793bf4b84edd22cbc2cc3"
+folder="bounty1_s10"
+suite="eval_s10_mujoco.py"
+dynamic="eval_dynamic_joystick.py"
+suite_sha="3a8a1f6b3ae17505e8e20025a0df126f01e9056f6455bc8291137a1d19605d0e"
+dynamic_sha="a8736a0de5f1584e21b5fef93f1acc405d3f909e01f1db4727d2f06c03ed511a"
+count=81
+profiles=11
+gates=8
+threads=1
+policy="policy.onnx"

@@ -1,0 +1,15 @@
+# Independent MuJoCo transfer of published terrain samples and commands.
+[source]
+maps="maps.npz"
+cases="official_terrain_conditions.json"
+map_hash="bcfd32a21bee8d9eb55db7f3a7129fad09e72934ec4e632bd2652722f6c95a0a"
+case_hash="f4c0e2ba662ed32e2da21f1672b6ae7065ca441dd5c68e1e24f7fc7cfbabcc3e"
+[course]
+warm=3.0
+end=60.0
+cross=0.93
+finish=1.2
+turn=1.0
+drift=0.5
+thickness=0.08
+minimum_span=0.0001

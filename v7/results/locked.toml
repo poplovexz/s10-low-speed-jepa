@@ -1,0 +1,14 @@
+# Same distribution as the 120-case comparison. Separate RNG stream.
+[common]
+seed=8139624
+load_n=5.0
+noise=0.008
+
+[holdout]
+trials=144
+seed=51181218305290053536799636888810810440009042417443103591338367452054089020849
+mu=[0.48,1.33]
+body_factor=[0.92,1.12]
+offset=[-0.010,0.010]
+damping=[0.91,1.09]
+delays=[0,1]
