@@ -1,0 +1,52 @@
+[learner]
+seeds = [17,37,71]
+width = 96
+latent = 24
+updates = 1200
+batch = 192
+lr = 0.002
+ema = 0.98
+align = 0.4
+direction = 0.1
+pool_seed = 813
+pool_size = 100000
+k = 20
+floor = 0.000001
+
+[validate]
+mu = [0.65,1.0,1.15]
+worst = 0.5
+
+# Absolute errors relative to goals, scales for lower-is-better ranking only.
+[goal]
+Y_vy=0.05
+Yaw_wz=0.05
+Y_dy=0.192
+Yaw_yaw=0.192
+
+[scale]
+Y_vy=0.004
+Yaw_wz=0.004
+Y_vx=0.005
+Y_wz=0.004
+Yaw_vx=0.006
+Yaw_vy=0.006
+Y_dx=0.025
+Y_dy=0.04
+Y_yaw=0.026
+Y_max_abs_yaw=0.05
+Yaw_dx=0.03
+Yaw_dy=0.03
+Yaw_yaw=0.035
+Y_slip=0.012
+Yaw_slip=0.012
+Y_heat=100.0
+Yaw_heat=100.0
+Y_wz_sd=0.18
+Yaw_wz_sd=0.18
+Y_tilt=0.05
+Yaw_tilt=0.05
+Y_stop_drift=0.018
+Yaw_stop_drift=0.018
+Y_duty_max=1.0
+Yaw_duty_max=1.0

@@ -1,0 +1,36 @@
+[validate]
+mu = [0.65,1.0,1.15]
+timing = {}
+size = 36
+worst = 0.4
+
+[goals]
+Y_vy = 0.05
+Yaw_wz = 0.05
+
+[per_second]
+Y_dy = 0.05
+Yaw_yaw = 0.05
+
+[scale]
+Y_max_abs_yaw=0.018
+Y_yaw=0.018
+Y_vy=0.0025
+Yaw_wz=0.0025
+Y_vx=0.004
+Yaw_vx=0.004
+Yaw_vy=0.004
+Y_wz=0.004
+Y_wz_sd=0.095
+Yaw_wz_sd=0.095
+Yaw_dy=0.018
+Yaw_dx=0.02
+Y_dx=0.022
+Y_dy=0.03
+Yaw_yaw=0.03
+Y_slip=0.009
+Yaw_slip=0.009
+Y_stop_drift=0.015
+Yaw_stop_drift=0.015
+Y_stop_yaw=0.02
+Yaw_stop_yaw=0.02

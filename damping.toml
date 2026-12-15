@@ -1,0 +1,51 @@
+[design]
+feedback_limit = 0.95
+correction_limit = 0.8
+# FL, FR, HL, HR in policy order
+front = [1.0,1.0,-1.0,-1.0]
+side = [1.0,-1.0,1.0,-1.0]
+radius = 0.081
+half_length = 0.2277
+wheel_y = 0.125
+blend_begin = 0.2
+blend_end = 0.26
+step_scale = 0.010
+eps = 0.00001
+settle_gain = 0.2
+phase_min = 0.02
+phase_max = 2.0
+
+[gait]
+rate = 3.125
+knee = 0.405
+lift = 0.147
+arc = 0.003
+lean = 0.218
+shift = 0.017
+stride = 0.24827319639025336
+turn_stride = 0.2315177054360109
+phase = 1.834134709430412
+start = 1.81259199364903
+wheel_gain = 1.0
+wheel_turn = 1.0
+gyro = 2.058444556043901
+roll_balance = 0.0
+pitch_balance = 0.0
+yaw_balance = 0.0
+support = 0.02514197600798619
+balance = 0.0029451375147597388
+slew = 0.26963078189114603
+memory = 0.060591979399358176
+
+[sample]
+timing = {}
+axes = ["Y","Yaw"]
+mu = [1.0]
+sign = [1]
+seed = 4896
+
+[bounds]
+yaw_balance = [-0.068,-0.022]
+stride = [0.26,0.316]
+turn_stride = [0.20,0.42]
+start = [-3.14159,3.14159]

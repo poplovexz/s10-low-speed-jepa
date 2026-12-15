@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+locked/
+trial/
+fresh/
+runs/
+probe_run/
+factory_sweep/
+video_run/
+cross/
+ws/
+baseline/
+sdk_runner
+sdk-run-*.csv
+runs-*/
+s10-sdk-*.tar.gz
