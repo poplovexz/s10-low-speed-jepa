@@ -1,0 +1,25 @@
+[layout]
+font='Noto Sans CJK SC'
+paper='#F1F4F7'
+ink='#152E43'
+sub='#496476'
+accent='#007B72'
+second='#CC602B'
+line='#D1DEE5'
+axis='#FFFFFF'
+figsize=[14.4,9.5]
+dpi=135
+title='山猫 S10    /    V8 低速控制'
+subtitle='MuJoCo 仿真    ·    单轴指令对应三个独立场次    ·    关节扭矩不代表实机温升'
+headings=['单轴低速响应','单轮接地峰值','关节扭矩均方根']
+axes=['X 前进','Y 横移','Yaw 转向']
+units=['m/s','m/s','rad/s']
+aggregate='total'
+section_order=['flat','transition','payload','near','mixed','holdout','brake_holdout']
+sections=['平地','速度切换','偏载与延迟','邻近速度','混合指令','随机扰动','急减速']
+group='overall_non_stress'
+joint=['髋外展','髋俯仰','膝关节','轮电机']
+legs=['左前','右前','左后','右后']
+legends=['各场峰值平均','单场最高']
+measurement='预热 {warmup_s:g} 秒，发令 {command_s:g} 秒，均速取最后 {valid:g} 秒。每个指令均为正向，另外两轴为零。'
+note='每个物理步合计同一轮的法向接触力，再取指令期间四轮中的最大值。'

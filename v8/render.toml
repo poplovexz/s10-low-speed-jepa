@@ -1,0 +1,15 @@
+[view]
+width = 960
+height = 576
+fps = 25
+off_samples = 1
+shadow_size = 768
+distance = 1.37
+target_z = 0.24
+azimuth = [102.0, 157.0, 125.0]
+elevation = [-24.0,-24.0,-65.0]
+hidden_group = 1
+floor_repeat = 2.5
+crf = 16
+font = "DejaVu Sans"
+tolerance = 0.00001

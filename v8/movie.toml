@@ -1,0 +1,15 @@
+[clip]
+order=["Y","X","Yaw"]
+labels=["横向平移","向前直行","原地转向"]
+name="山猫 S10   /   V8"
+notice="MuJoCo 仿真"
+motion="发令"
+stop="停车"
+font="Noto Sans CJK SC"
+ink="0xF3F8FC"
+background="0x101C2E"
+accent="0x62EDC7"
+height=54
+size=24
+margin=22
+threads=2
