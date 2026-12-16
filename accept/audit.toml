@@ -1,0 +1,17 @@
+config="experiment.toml"
+reference="v7/results/comparison"
+study="v91/study.toml"
+bench_reference="v8/results/bench.csv"
+terrain_reference="v8/results/terrain.csv"
+atlas_reference="v8/results/atlas.csv"
+groups_reference="v91/factory.json"
+[bench]
+keys=["id","kind","mu","pre_s","pre_y","mass","offset","scale","kd","delay","noise","seed","cx","cy","cw","duration"]
+[terrain]
+keys=["terrain","parameter","mu","command","seconds","required_x"]
+success="passed"
+[atlas]
+keys=["id","terrain","level","axis","speed","mu","mass"]
+success="finished"
+[gait]
+keys=["roll_rms_deg","pitch_rms_deg","base_z_std_m","action_rate_rms","action_jerk_rms","total_sum_tau2"]

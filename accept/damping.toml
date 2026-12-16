@@ -1,0 +1,19 @@
+parent_sha="b086cd93b85d145ff53db2a910ae2a9d5928c1ba0b2510b8e8ea3fb24798afd6"
+# Controller gains and physical limits defined independently of evaluation cases.
+[detect]
+lower_margin=0.00008
+upper=0.55
+width=0.145
+symmetry=0.0001
+cap=0.033
+wheel_cap=0.78
+[gains]
+alpha=0.6726920071277366
+knee=0.177
+gyro=-0.2685195740509416
+lateral=0.015910127683950018
+twist=-0.055
+cadence=-0.015
+follow=0.53
+yaw=-0.001368018978952321
+roll=-0.5

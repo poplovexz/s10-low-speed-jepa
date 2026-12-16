@@ -1,0 +1,33 @@
+{
+  "weights": {
+    "candidate": "c0d3461f96bc98ae976eeafdd58709071911d960048c7836cf05513185343e06",
+    "factory": "92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d"
+  },
+  "traces": 88,
+  "tolerance": 0.001,
+  "real_robot": false,
+  "short_delta": {
+    "vx": 8.95394772740428e-08,
+    "vy": 3.995002965592742e-07,
+    "wz": 3.073665511450774e-07,
+    "slip": 1.3682450901442156e-09
+  },
+  "arm64": {
+    "direction": 22,
+    "cases": 22,
+    "passed": 19,
+    "posture_events": 0,
+    "nominal_higher": 4,
+    "higher": 74,
+    "joint_pairs": 352
+  },
+  "x86": {
+    "direction": 22,
+    "cases": 22,
+    "passed": 19,
+    "posture_events": 0,
+    "nominal_higher": 4,
+    "higher": 74,
+    "joint_pairs": 352
+  }
+}

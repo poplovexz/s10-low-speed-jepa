@@ -1,4 +1,21 @@
-# 山猫 S10 低速轮腿控制 · V8 仿真复核
+# 山猫 S10 低速轮腿控制 · 实机协测申请
+
+**本次申请复核 [calibrate/sync/policy.onnx](calibrate/sync/policy.onnx)。** 以下均为仿真记录，尚无实机验收或温升结论。
+
+[本次申请](emulation/协测申请预览.md) · [跨平台结果与未通过样本](emulation/) · [构建及复现](calibrate/REPRODUCE.md) · [原厂与候选并排视频](calibrate/sync/results/paired.mp4) · [三轴视频](calibrate/sync/results/axes.mp4) · [实测记录模板](calibrate/sync/hardware/)
+
+在 MuJoCo 中使用厂商 SDK 的 C++ 策略运行器与 ARM64 推理库（QEMU），每次单独下发一条 +0.05 指令，其余分量置零。发令 10 秒，取末 8 秒均速。前进 +0.05005 m/s，横移 +0.05079 m/s，转向 +0.05250 rad/s。此处未测设备端实时性。
+
+起步方式会改变关节负载。三个初始高度下，分别有 4、5、5 项关节扭矩均方根高于同场原厂。三个偏载横移工况在 40 ms 感知延迟下均低于内部筛选速度下限。详见[原始数据和关节明细](emulation/verified/)。各场实机温升仍需同机测量。
+
+![偏载横移与起步负载](emulation/results.png)
+
+策略 SHA-256 为 `c0d3461f96bc98ae976eeafdd58709071911d960048c7836cf05513185343e06`。请从仓库根目录按[离线复核步骤](emulation/README.md#离线复核步骤)执行。仓库其他模型用于复现和追溯历史结果。
+
+<details>
+<summary>历史申请与复现记录</summary>
+
+## 早期仿真复核 · V8
 
 [本轮说明与风险](v8/)　[模型 v8/policy.onnx](v8/policy.onnx)　[24 秒仿真视频](v8/results/s10-v8.mp4)　[逐场数据](v8/results/)　[复现步骤](v8/REPRODUCE.md)
 
@@ -13,7 +30,7 @@
 
 ## 历史记录 · V5 申请
 
-以下记录和根目录的 `policy.onnx` 对应首次申请。复核当前版本时请使用上方 V8 模型和复现页。
+以下记录和根目录的 `policy.onnx` 对应首次申请。复核本次申请请使用页面顶部指定的模型。
 
 面向云深处[开源悬赏 1](https://developer.deeprobotics.cn/community/t/1-20-000-s10/336)。保留原厂 57 维观测、16 维动作、关节 PD 和控制周期。用关节与 IMU 信号估计横移速度，结合角速度反馈控制横移和转向。运行时只需替换一个 [policy.onnx](policy.onnx)。
 
@@ -96,5 +113,7 @@ PYTHON=python bash replay.sh fresh 8
 参考 [open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa) 的表征增量思路，在魔搭 A10 上对比离线预测器和步态筛选器。[普通回归和 JEPA](search/scores.csv) 找到了同一个最优初始参数组 37399。未观察到 JEPA 相对普通回归的独立优势。最终效果包含后续步态优化、限幅反馈和基于传感器的速度估计。部署无须运行 JEPA。详见[训练对照](EXPERIMENTS.md)和[各版取舍](METHOD.md)。
 
 自有代码采用 [BSD-3-Clause](LICENSE)。原厂权重、派生模型中的原厂部分、去掉视觉网格的 MJCF 及视频中的机器人模型来自上述官方 SDK，保留[上游许可](assets/LICENSE-sdk)。完整工程由脚本从上游固定提交取得，第三方组件保留各自许可。
+
+</details>
 
 </details>

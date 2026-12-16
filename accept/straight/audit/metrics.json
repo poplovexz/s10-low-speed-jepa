@@ -1,0 +1,225 @@
+{
+  "sha": "98b243c95d5c8c6b167ee795d5b1f4a3a677b09eca5060df1caef401cc873086",
+  "axes": {
+    "X": {
+      "actual": 0.05005,
+      "dyaw": 0.004,
+      "joints": 16,
+      "over": 0,
+      "max_rms_ratio": 0.6025957857718592
+    },
+    "Y": {
+      "actual": 0.04971,
+      "dyaw": 1.3061,
+      "joints": 16,
+      "over": 0,
+      "max_rms_ratio": 0.9644147901028634
+    },
+    "Yaw": {
+      "actual": 0.05035,
+      "dyaw": 28.196,
+      "joints": 16,
+      "over": 0,
+      "max_rms_ratio": 0.8234144707458687
+    }
+  },
+  "profiles": 81,
+  "passes": {
+    "onnx_contract": true,
+    "zero_cmd_stability": true,
+    "low_speed_005_all6": true,
+    "low_y_yaw_coupling": true,
+    "nominal_calibration_and_monotonicity": true,
+    "sim2real_stress_suite": true,
+    "obstacles_all_terrains": true,
+    "thermal_like_for_like": true
+  },
+  "suite": true,
+  "dynamic": true,
+  "smooth": true,
+  "kick": 0.0797,
+  "profiles_dynamic": 11,
+  "comparisons": 1296,
+  "over": 151,
+  "falls": 0,
+  "nonfinite": 0,
+  "comparisons_group": 80,
+  "worst_group_ratio": 0.9236155336208838,
+  "groups_over": 0,
+  "bench": {
+    "section": "all",
+    "n": 324,
+    "force": 123.7135429840295,
+    "maximum": 285.3081371140931,
+    "before": 121.23935215721113,
+    "before_max": 285.3081371140931,
+    "higher": 172,
+    "failed": 0,
+    "wrong_way": 0,
+    "lateral_mae": 0.004355589354224536,
+    "yaw_deg": 33.33080242349645,
+    "shake": 0.13428579844338698,
+    "slide": 0.06249555952920929
+  },
+  "terrain": {
+    "n": 48,
+    "complete": 41,
+    "stock": 29,
+    "lost": [],
+    "failures": [],
+    "incomplete": [
+      2,
+      3,
+      4,
+      8,
+      15,
+      26,
+      37
+    ]
+  },
+  "atlas": {
+    "n": 300,
+    "complete": 243,
+    "stock": 95,
+    "lost": [],
+    "failures": [],
+    "incomplete": [
+      64,
+      65,
+      66,
+      67,
+      80,
+      81,
+      82,
+      83,
+      84,
+      100,
+      101,
+      102,
+      103,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      176,
+      177,
+      178
+    ]
+  },
+  "repeat": {
+    "n": 116,
+    "passed": 106,
+    "speed_ok": 106,
+    "failed": 0,
+    "worst_yaw": 4.430107841648968,
+    "yaw_excess": 0,
+    "mae": 0.01903971376086564,
+    "mean_N": 153.5339796905671,
+    "p95_N": 201.54630269341834,
+    "worst_N": 217.5250166292323,
+    "mean_slide": 0.058005663332872937,
+    "mean_force_slip": 2.229626992388791,
+    "missed": [
+      45,
+      54,
+      56,
+      74,
+      79,
+      85,
+      103,
+      108,
+      110,
+      111
+    ],
+    "mean_tau2": 640.5316100354382,
+    "mean_peak_rms": 5.590010490639725,
+    "mean_brake_peak": 109.26202595980989,
+    "mean_progress": 0.9718024384187918,
+    "mean_tau2_m": 933.3018178939242,
+    "mean_slide_m": 0.08661951971572945,
+    "nonpositive_progress": 0,
+    "brake_peak": {
+      "mean": 109.26202595980989,
+      "p95": 118.64695157884714,
+      "max": 121.1553197017029
+    },
+    "full_yaw_deg": {
+      "mean": 3.375025765744209,
+      "p95": 5.945676407008776,
+      "max": 7.1660524334888
+    },
+    "tilt_deg": {
+      "mean": 1.5031102813643853,
+      "p95": 1.875273531522837,
+      "max": 2.013419046362754
+    },
+    "stop_dy": {
+      "mean": 0.007945900090876363,
+      "p95": 0.0130254339288014,
+      "max": 0.013879140446368288
+    },
+    "stop_max_dy": {
+      "mean": 0.015823349634362334,
+      "p95": 0.026492585903906463,
+      "max": 0.030084410134818107
+    },
+    "stop_reverse": {
+      "mean": 0.07204533944663054,
+      "p95": 0.16764153496060025,
+      "max": 0.2644328256476904
+    },
+    "stop_end": {
+      "mean": 0.00033581158355035315,
+      "p95": 0.0005955382679524559,
+      "max": 0.0006901146847890043
+    },
+    "whole_pass": 96
+  },
+  "sdk-nominal": {
+    "n": 4,
+    "max_delta": 3.0525693460944914e-06,
+    "failures": 0
+  },
+  "sdk-precision": {
+    "n": 4,
+    "max_delta": 0.0,
+    "failures": 0
+  }
+}

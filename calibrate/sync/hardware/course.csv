@@ -1,0 +1,5 @@
+kind,policy,sha,pair_id,device,firmware,surface,payload,window_s,condition,status,battery,ambient_c,raw_trace,video,reviewer,completed,smoothness,appearance,comment
+obstacle,candidate,c0d3461f96bc98ae976eeafdd58709071911d960048c7836cf05513185343e06,,,,,,,,,,,,,,,,,
+obstacle,factory,92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d,,,,,,,,,,,,,,,,,
+gait,candidate,c0d3461f96bc98ae976eeafdd58709071911d960048c7836cf05513185343e06,,,,,,,,,,,,,,,,,
+gait,factory,92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d,,,,,,,,,,,,,,,,,

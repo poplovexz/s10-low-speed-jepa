@@ -1,0 +1,12 @@
+source="calibrate"
+entry="trial/goal/inertial/START-HERE.md"
+code_limit=500
+compression=3
+sums="calibrate/CHECKSUMS"
+archive_files=[
+"trial/goal/delay.py","trial/goal/delay.csv","trial/goal/compare_delay.py",
+"trial/goal/track_rate.py","trial/goal/track-rate.toml","trial/goal/track-rate/fresh.csv",
+"trial/goal/track-rate/0.7.onnx","trial/goal/inertial/phase.csv"
+]
+patterns=["trial/goal/inertial/*/*.csv"]
+ignore=["summary-incomplete.csv"]

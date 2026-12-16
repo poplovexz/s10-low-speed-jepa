@@ -1,0 +1,8 @@
+[diagnostic]
+anchor = 102
+section = "payload"
+controls = ["mu", "mass", "offset"]
+seed_count = 5
+seed_step = 1
+warning_deg = 5.0
+

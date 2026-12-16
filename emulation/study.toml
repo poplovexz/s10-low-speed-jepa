@@ -1,0 +1,27 @@
+config="experiment.toml"
+adapter="sdk.toml"
+model="calibrate/sync"
+reference="accept/straight"
+risk="accept/robust.toml"
+original="assets"
+cpu="cortex-a72"
+emulator="qemu-aarch64"
+lib="third_party/onnxruntime/arm/lib/libonnxruntime.so"
+arm_ort_sha256="0afd69a0ae38c5099fd0e8604dda398ac43dee67cd9c6394b5142b19e82528de"
+guest="emulation/guest.sh"
+probe="v9/probe.toml"
+side_axis="Y"
+tracking=["dx","dy","yaw"]
+signals=["kp","position","kd","velocity","feedforward"]
+native_lib="third_party/onnxruntime/x86/lib/libonnxruntime.so"
+x86_ort_sha256="3da6146e14e7b8aaec625dde11d6114c7457c87a5f93d744897da8781e35c673"
+nominal_reference="results/sdk-precision.csv"
+additional_start=["touch","short_height"]
+delay_studies=["prior","challenge","fresh-load"]
+[chart]
+platform="arm64"
+font="Noto Sans CJK SC"
+titles={nominal="默认高度",touch="轮子刚接地",short_height="低初始高度"}
+axes={X="前进",Y="横移",Yaw="转向"}
+joints={fl_hipx="左前髋外展",fr_wheel="右前轮",hr_hipx="右后髋外展"}
+colors=["#00776F","#22649A","#914176"]

@@ -1,0 +1,5 @@
+study="emulation/study.toml"
+profile="accept/straight/spec.toml"
+bias=[-0.032,-0.024,-0.016,-0.008,0.0,0.008,0.016,0.024,0.032]
+lean=[-0.008,0.0,0.008]
+command=[0.0,0.018]

@@ -1,0 +1,9 @@
+parent_sha="246940adecf3216009f3e450927600c55a7d85284fd2576f3ddab5f8baef2877"
+support_sha="ff14afb0025b6083d1bbc47ad97b68a4c810af22991ecc70ebb976f56e02b63d"
+[support]
+sin2=-0.009
+[gate]
+input=[0.17,0.20,0.25,0.30,0.32,0.35]
+demand=[0.185,0.207,0.24,0.268,0.274,0.279]
+cross_ratio=0.5
+crouch=0.56

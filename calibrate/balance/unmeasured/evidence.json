@@ -1,0 +1,14 @@
+{
+  "policies": {
+    "candidate": "79144336cc5b0033d896a5dc3a9585c2fab49a727118f806b3dd097ac9d9b8fc",
+    "factory": "92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d"
+  },
+  "unresolved_rows": 106,
+  "direction_pairs": 0,
+  "positive_pairs": 0,
+  "axes_with_motion": [],
+  "axes_with_temperature": [],
+  "obstacle_pairs": 0,
+  "gait_pairs": 0,
+  "official_review": "required"
+}

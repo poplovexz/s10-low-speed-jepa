@@ -1,0 +1,8 @@
+[phase]
+speeds=[0.18,0.25,0.32]
+samples=8
+surface=[0.75,1.25]
+extra_mass=[0.0,1.8]
+offset=[-0.009,0.009]
+delays=[0,1,2]
+noise=[0.003,0.009]

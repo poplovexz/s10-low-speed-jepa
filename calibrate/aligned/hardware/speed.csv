@@ -1,0 +1,7 @@
+axis,cmd,policy,sha,pair_id,device,firmware,surface,payload,battery,ambient_c,window_s,status,raw_trace,notes,actual,dx_m,dy_m,yaw_rad,external_tracking
+X,0.05,candidate,09e294bacc8735f6db9994341c711cb76dea5c67e247cf74cfad41474f051634,,,,,,,,,,,,,,,,
+X,0.05,factory,92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d,,,,,,,,,,,,,,,,
+Y,0.05,candidate,09e294bacc8735f6db9994341c711cb76dea5c67e247cf74cfad41474f051634,,,,,,,,,,,,,,,,
+Y,0.05,factory,92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d,,,,,,,,,,,,,,,,
+Yaw,0.05,candidate,09e294bacc8735f6db9994341c711cb76dea5c67e247cf74cfad41474f051634,,,,,,,,,,,,,,,,
+Yaw,0.05,factory,92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d,,,,,,,,,,,,,,,,

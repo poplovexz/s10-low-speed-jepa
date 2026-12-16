@@ -1,0 +1,90 @@
+{
+  "sha": "48476a8b9726636ac4371f627b6f11e0adc61fbc3264b5b987205cfd71425f4e",
+  "axes": {
+    "X": {
+      "actual": 0.05005,
+      "dyaw": 0.004,
+      "joints": 16,
+      "over": 0,
+      "max_rms_ratio": 0.6025957857718592
+    },
+    "Y": {
+      "actual": 0.04971,
+      "dyaw": 1.3061,
+      "joints": 16,
+      "over": 0,
+      "max_rms_ratio": 0.9644147901028634
+    },
+    "Yaw": {
+      "actual": 0.05028,
+      "dyaw": 28.1762,
+      "joints": 16,
+      "over": 0,
+      "max_rms_ratio": 0.8231570393528856
+    }
+  },
+  "profiles": 81,
+  "passes": {
+    "onnx_contract": true,
+    "zero_cmd_stability": true,
+    "low_speed_005_all6": true,
+    "low_y_yaw_coupling": true,
+    "nominal_calibration_and_monotonicity": true,
+    "sim2real_stress_suite": true,
+    "obstacles_all_terrains": true,
+    "thermal_like_for_like": true
+  },
+  "suite": true,
+  "dynamic": true,
+  "smooth": true,
+  "kick": 0.0797,
+  "profiles_dynamic": 11,
+  "comparisons": 1296,
+  "over": 143,
+  "falls": 0,
+  "nonfinite": 0,
+  "comparisons_group": 80,
+  "worst_group_ratio": 0.9236155336208838,
+  "groups_over": 0,
+  "bench": {
+    "section": "all",
+    "n": 324,
+    "force": 124.36816193496723,
+    "maximum": 285.3081371140931,
+    "before": 121.23935215721113,
+    "before_max": 285.3081371140931,
+    "higher": 174,
+    "failed": 0,
+    "wrong_way": 0,
+    "lateral_mae": 0.004288935753371693,
+    "yaw_deg": 33.33080242349645,
+    "shake": 0.13830210364095671,
+    "slide": 0.061709571827795066
+  },
+  "terrain": {
+    "n": 48,
+    "complete": 41,
+    "stock": 29,
+    "lost": [],
+    "failures": [],
+    "incomplete": [
+      2,
+      3,
+      4,
+      8,
+      15,
+      26,
+      37
+    ]
+  },
+  "sdk-nominal": {
+    "n": 4,
+    "max_delta": 3.0525693460944914e-06,
+    "failures": 0
+  },
+  "sdk-precision": {
+    "n": 4,
+    "max_delta": 0.0,
+    "failures": 0
+  }
+}

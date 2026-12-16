@@ -1,0 +1,5 @@
+study="emulation/study.toml"
+activation="calibrate/gate.toml"
+window="calibrate/checkload.toml"
+scales=[1.0,1.01,1.02,1.03,1.04,1.05,1.06,1.08]
+long=["nominal","smooth","loaded"]

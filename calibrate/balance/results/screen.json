@@ -1,0 +1,46 @@
+{
+  "sha": "79144336cc5b0033d896a5dc3a9585c2fab49a727118f806b3dd097ac9d9b8fc",
+  "axes": {
+    "X": {
+      "actual": 0.05005,
+      "dyaw": 0.004,
+      "joints": 16,
+      "over": 0,
+      "max_rms_ratio": 0.6025957857718592
+    },
+    "Y": {
+      "actual": 0.04971,
+      "dyaw": 1.3061,
+      "joints": 16,
+      "over": 0,
+      "max_rms_ratio": 0.9644147901028634
+    },
+    "Yaw": {
+      "actual": 0.05204,
+      "dyaw": 29.0347,
+      "joints": 16,
+      "over": 0,
+      "max_rms_ratio": 0.8256693216217558
+    }
+  },
+  "profiles": 81,
+  "passes": {
+    "onnx_contract": true,
+    "zero_cmd_stability": true,
+    "low_speed_005_all6": true,
+    "low_y_yaw_coupling": true,
+    "nominal_calibration_and_monotonicity": true,
+    "sim2real_stress_suite": true,
+    "obstacles_all_terrains": true,
+    "thermal_like_for_like": true
+  },
+  "suite": true,
+  "dynamic": true,
+  "smooth": true,
+  "kick": 0.0798,
+  "profiles_dynamic": 11,
+  "comparisons": 1296,
+  "over": 147,
+  "falls": 0,
+  "nonfinite": 0
+}

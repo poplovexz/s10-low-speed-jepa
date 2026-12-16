@@ -1,0 +1,11 @@
+source="accept/straight/policy.onnx"
+risk="accept/robust.toml"
+adverse="accept/straight/results/challenge.csv"
+group="eccentric"
+axis="Y"
+minimum_ratio=0.831
+long=["loaded"]
+window="calibrate/checkload.toml"
+[short]
+duration=6.0
+exclude=1.0
