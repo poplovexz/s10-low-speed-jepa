@@ -1,11 +1,11 @@
-# 山猫 S10 低速响应协测资料
+# 山猫 S10 低速轮腿控制 · 实机协测申请
 
-**本次仅使用 [calibrate/sync/policy.onnx](calibrate/sync/policy.onnx)。** SHA-256 为 `c0d3461f96bc98ae976eeafdd58709071911d960048c7836cf05513185343e06`。
+**本次复核请使用 [validation/policy.onnx](validation/policy.onnx)**，SHA-256 为 `3dd05718b510fe2584433083c1307224223c52e0a95fbce717d5b9ec3915eccd`。根目录及其他目录中的模型保留用于复现历史结果。
 
-建议先看[协测申请预览](emulation/协测申请预览.md)和[最新复核结论](emulation/README.md)。本包为离线仿真与复核资料，尚无实机验收和温度结果。
+[复测报告与已知问题](validation/) · [构建与运行](validation/REPRODUCE.md) · [24 秒仿真视频](validation/axes.mp4) · [逐场数据](validation/deployment.csv) · [实测记录模板](validation/hardware/) · [社区申请帖](https://developer.deeprobotics.cn/community/t/1-s10-v5/396)
 
-[原厂与候选并排视频](calibrate/sync/results/paired.mp4) · [起步与延迟数据图](emulation/results.png) · [跨平台轨迹与评分](emulation/verified/results.csv) · [实测模板](calibrate/sync/hardware)
+SDK 的 C++ 运行器在 x86 和 QEMU 模拟的 ARM64 上回放相同的 22 个工况，均通过内部运动判定。标准起步分别给定 +0.05 指令，模拟 ARM64 的前进、横移和转向均速为 +0.050055 m/s、+0.050076 m/s、+0.048448 rad/s。合成地形完成 41/48 场。
 
-[原来使用的仿真脚本](calibrate/README.md)给出三条正向指令的扭矩对照为 0/48 项高于原厂。厂商 SDK 渐进起步下，三个初始高度分别测得 4、5、5 项偏高。请按不同流程分别解读，最终以实机温度对照为准。
+三种高度起步的 144 个关节项中，按发令全段 10 秒统计，扭矩均方根均未高于同场原厂。单看前两秒仍有 15 项偏高。横移减速中突然清零，240 条记录有 70 条超出内部 5° 偏航限值。**目前仅有仿真数据，尚无实机温升或验收结论。**
 
-[基础复现说明](calibrate/REPRODUCE.md)和[增补复现说明](emulation/README.md#离线复核步骤)包括校验命令与未完成样本。除以上指定模型与本次预览外，归档中的旧模型、历史说明和申请草稿用于追溯试验。
+![三轴低速均速、全段净运动与清零后偏航](validation/results.png)

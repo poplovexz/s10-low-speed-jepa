@@ -1,0 +1,11 @@
+study = "emulation/study.toml"
+stock = "assets/policy/policy.onnx"
+turn = "Yaw"
+repeats = 5
+walk_s = 10.0
+ignore_s = 2.0
+early_s = 2.0
+factory_traces="emulation/records/traces"
+history_sha="867214efdaec1f3dba1bc28a97c75e8594ece2e42d3264a6d72471db5a0c1cdb"
+linear=0.01
+angular=0.02

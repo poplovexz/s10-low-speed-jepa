@@ -1,0 +1,9 @@
+window,count,old_above,above,max_delta,series,axis,joint,start_s
+command,144,14,0,-0.0002031807515694914,short_height,Y,fr_wheel,
+start,144,15,15,1.5707685463164998,short_height,Yaw,hr_hipx,
+steady,144,6,0,-0.005483755539399643,short_height,Y,fr_wheel,
+stop,144,18,3,0.6381529106965593,nominal,Yaw,fr_hipx,
+max_0.5s,144,30,30,2.7709589598915625,short_height,Yaw,hr_hipx,0.6
+max_1.0s,144,26,21,2.4465985021498806,touch,Yaw,fl_hipx,0.02
+max_2.0s,144,15,18,1.5707685463164998,short_height,Yaw,hr_hipx,0.0
+max_5.0s,144,12,12,0.451533747603154,nominal,Yaw,hr_hipx,0.0

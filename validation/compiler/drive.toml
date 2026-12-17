@@ -1,0 +1,14 @@
+study="emulation/study.toml"
+spec="accept/straight/spec.toml"
+joint="hipx"
+[activation]
+band=[0.0,0.032,0.059,0.084]
+cross=0.004
+tilt=[1.4,2.5]
+limit=0.05
+[support]
+axis="Y"
+bend="knee"
+range=[0.381,0.403]
+wheel_mask=[0.0,1.0,0.0,0.0]
+correction_cap=0.33

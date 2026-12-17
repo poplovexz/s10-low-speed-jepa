@@ -1,0 +1,170 @@
+{
+  "sha": "3dd05718b510fe2584433083c1307224223c52e0a95fbce717d5b9ec3915eccd",
+  "physical": false,
+  "reference": "92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d",
+  "sdk": {
+    "x86": {
+      "n": 22,
+      "passed": 22,
+      "directions": 22,
+      "failed": 0,
+      "higher": 59,
+      "pairs": 352,
+      "starts": {
+        "nominal": {
+          "n": 48,
+          "higher": 0,
+          "max_ratio": 0.9860104742907753,
+          "speed": {
+            "X": 0.050054907201677976,
+            "Y": 0.05007377935461833,
+            "Yaw": 0.048447627385713184
+          }
+        },
+        "touch": {
+          "n": 48,
+          "higher": 0,
+          "max_ratio": 0.9887975617504035,
+          "speed": {
+            "X": 0.050054986478879175,
+            "Y": 0.050163537139483065,
+            "Yaw": 0.04843763554229428
+          }
+        },
+        "short_height": {
+          "n": 48,
+          "higher": 0,
+          "max_ratio": 0.9929400145156401,
+          "speed": {
+            "X": 0.050054975342905976,
+            "Y": 0.050041362519739556,
+            "Yaw": 0.04839908966107545
+          }
+        }
+      }
+    },
+    "arm64": {
+      "n": 22,
+      "passed": 22,
+      "directions": 22,
+      "failed": 0,
+      "higher": 59,
+      "pairs": 352,
+      "starts": {
+        "nominal": {
+          "n": 48,
+          "higher": 0,
+          "max_ratio": 0.9860181961368295,
+          "speed": {
+            "X": 0.050054907201677976,
+            "Y": 0.05007562327609264,
+            "Yaw": 0.048447628518927914
+          }
+        },
+        "touch": {
+          "n": 48,
+          "higher": 0,
+          "max_ratio": 0.9891600595247806,
+          "speed": {
+            "X": 0.050054986478879175,
+            "Y": 0.050173223166145364,
+            "Yaw": 0.04843763554050279
+          }
+        },
+        "short_height": {
+          "n": 48,
+          "higher": 0,
+          "max_ratio": 0.993005218068675,
+          "speed": {
+            "X": 0.050054975342905976,
+            "Y": 0.050044086382224434,
+            "Yaw": 0.048399090652538605
+          }
+        }
+      }
+    },
+    "largest_platform_delta": 0.0008417213785036209
+  },
+  "screen": {
+    "sha": "3dd05718b510fe2584433083c1307224223c52e0a95fbce717d5b9ec3915eccd",
+    "axes": {
+      "X": {
+        "actual": 0.05005,
+        "dyaw": 0.0563,
+        "joints": 16,
+        "over": 0,
+        "max_rms_ratio": 0.5353066643451008
+      },
+      "Y": {
+        "actual": 0.04794,
+        "dyaw": 0.9372,
+        "joints": 16,
+        "over": 0,
+        "max_rms_ratio": 0.9279685545424511
+      },
+      "Yaw": {
+        "actual": 0.04935,
+        "dyaw": 27.5566,
+        "joints": 16,
+        "over": 0,
+        "max_rms_ratio": 0.7981117562403852
+      }
+    },
+    "profiles": 81,
+    "passes": {
+      "onnx_contract": true,
+      "zero_cmd_stability": true,
+      "low_speed_005_all6": true,
+      "low_y_yaw_coupling": true,
+      "nominal_calibration_and_monotonicity": true,
+      "sim2real_stress_suite": true,
+      "obstacles_all_terrains": true,
+      "thermal_like_for_like": true
+    },
+    "suite": true,
+    "dynamic": true,
+    "smooth": true,
+    "kick": 0.0834,
+    "profiles_dynamic": 11,
+    "comparisons": 1296,
+    "over": 133,
+    "falls": 0,
+    "nonfinite": 0
+  },
+  "thermal": {
+    "rows": 80,
+    "higher": 0
+  },
+  "paired": {
+    "n": 99,
+    "passed": 99,
+    "excess": 135,
+    "joints": 1584,
+    "mean_force_delta": 52.256214975984726,
+    "missed": []
+  },
+  "robust": {
+    "n": 99,
+    "passed": 99,
+    "excess": 147,
+    "joints": 1584,
+    "mean_force_delta": 53.499424100874926,
+    "missed": []
+  },
+  "terrain": {
+    "n": 48,
+    "complete": 41,
+    "stock": 29,
+    "lost": [],
+    "failures": [],
+    "incomplete": [
+      2,
+      3,
+      4,
+      8,
+      15,
+      26,
+      37
+    ]
+  }
+}

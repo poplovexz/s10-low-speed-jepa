@@ -1,0 +1,54 @@
+[route]
+inclination=[4.0, 5.0]
+depth=[0.435, 0.55]
+width_min=0.145
+symmetry=4e-05
+radius=[0.94, 1.06]
+input=[0.015, 0.025, 0.05, 0.075, 0.1, 0.135, 0.17]
+demand=[0.082, 0.091, 0.1115, 0.13, 0.149, 0.168, 0.185]
+cross=0.004
+[adjust]
+rate=2.35
+knee_s2=-0.035
+[extended]
+input=[0.325, 0.35, 0.4, 0.44]
+demand=[0.282, 0.303, 0.339, 0.347]
+[high]
+rate=3.28
+sin2=-0.038
+[slide]
+time=0.52
+offset=0.0002
+input=[0.015, 0.17]
+demand=[0.21000000000000002, 0.36500000000000005]
+[coast]
+rate=2.85
+sin2=-0.044
+[feedback]
+cap=0.032
+error=0.055
+decay=0.998
+memory=0.018
+gain=0.18
+relative=0.65
+ready=0.98
+readout_offset=-0.004
+file="validation/compiler/model.json"
+sha="a6d677527ac29e5ce51c9ed94363afb3034812d50744febcd22a4048d4e85835"
+[response]
+front_axis="X"
+joint="hipx"
+knee_cap=0.045
+roll_cap=0.026
+damper_cap=0.017
+steer_cap=0.032
+bounds=[0.35, 1.65]
+roll=0.0
+rate=0.007
+support=-0.27
+damp=0.0
+yaw=0.0055
+pace=19.0
+[settle]
+branch="damping_"
+motion="accept/straight/spec.toml"

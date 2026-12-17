@@ -1,0 +1,85 @@
+{
+  "plan": {
+    "parent_sha": "e6724b989079106b132e76ae451a5025484cddda78aeda744eca55efb8431851",
+    "branch": "adaptive_Y_fade_",
+    "defaults": {
+      "trim": 0.012,
+      "heading": 0.042
+    },
+    "relief": {
+      "rule": "validation/compiler/drive.toml",
+      "motion": [
+        0.028,
+        0.042,
+        0.056,
+        0.072
+      ],
+      "depth": [
+        0.396,
+        0.402,
+        0.418,
+        0.435
+      ],
+      "legs": [
+        "fl"
+      ],
+      "pitch": "hipy",
+      "wheel_cap": 0.55
+    },
+    "feedback": {
+      "recovery_profile": "accept/straight/spec.toml",
+      "phase_range": [
+        0.5,
+        1.5
+      ],
+      "taper": 0.009,
+      "heading": [
+        0.02,
+        0.04
+      ]
+    }
+  },
+  "option": {
+    "begin": 0.023,
+    "trim": 0.012,
+    "heading": 0.042,
+    "bias": 0.002,
+    "width": -0.011,
+    "front": 0.005,
+    "diagonal": 0.0,
+    "pitch": 0,
+    "balance": 0,
+    "relax": 0.0,
+    "track": 0.0
+  },
+  "sha": "3dd05718b510fe2584433083c1307224223c52e0a95fbce717d5b9ec3915eccd",
+  "parent": "e6724b989079106b132e76ae451a5025484cddda78aeda744eca55efb8431851",
+  "restart": {
+    "plan": {
+      "axis": "X",
+      "band": [
+        0.028,
+        0.042,
+        0.056,
+        0.072
+      ],
+      "rest_from": 0.082,
+      "rest_range": [
+        0.085,
+        0.094,
+        0.112,
+        0.126
+      ],
+      "tilt": [
+        1.4,
+        2.5
+      ]
+    },
+    "option": {
+      "narrow": -0.008,
+      "front": 0.0085,
+      "stand": 0.0019
+    }
+  },
+  "base": "d0d767ddcf0a383d03b18e0e7a31e53a312a1ad0b1991dd2330886c0392a9356"
+}

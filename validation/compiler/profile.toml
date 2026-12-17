@@ -1,0 +1,4 @@
+study="emulation/study.toml"
+parent="validation/base"
+motion="accept/straight/spec.toml"
+recipe="validation/compiler/plan.toml"
